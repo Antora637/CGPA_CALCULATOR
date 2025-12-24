@@ -1,0 +1,29 @@
+Student Name: an
+Roll: 2
+Courses:
+ - ggg (Marks: 77, Grade: A, GPA:3.75)
+ - hh (Marks: 44, Grade: D, GPA:2)
+Total Secured Points: 15.25
+CGPA: 3.05
+--------------------------
+Student Name: Umme habiba
+Roll: 230637
+
+Courses:
+ - TNT (Marks: 65, Grade: B+, GPA:3.25)
+ - MOF (Marks: 2.85, Grade: F, GPA:0)
+ - ss (Marks: 80, Grade: A+, GPA:4)
+
+Total Secured Points: 21.75
+CGPA: 3.22
+--------------------------
+Student Name: antora
+Roll: 23
+
+Courses:
+ - ad (Marks: 77, Grade: A, GPA:3.75)
+ - addd (Marks: 88, Grade: A+, GPA:4)
+
+Total Secured Points: 23.25
+CGPA: 3.88
+--------------------------
